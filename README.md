@@ -15,6 +15,8 @@ It walks through thirteen of my own hardware and software projects, from 8-bit c
 <sub>As an Amazon Associate, the author earns from qualifying purchases. Buying through this link
 supports these projects at no extra cost to you.</sub>
 
+### 🛒 [Hardware and books — the author's shop](https://store.retro-cpu.co.uk/)
+
 This project contain a schematic and a software for MSX computers.
 The schematic is a design to allow writing and reading the AT28C256 EEPROM
 (EEPROM = Electronically Rewritable Read Access Memory).
